@@ -1,4 +1,6 @@
 {
+ "corpus": "it/abruzzo/acts",
+ "path": "italy/abruzzo/acts",
  "publisher": "Istituto Poligrafico e Zecca dello Stato S.p.A., Gazzetta Ufficiale della Repubblica Italiana, 3a Serie Speciale - Regioni",
  "name": "Abruzzo",
  "code": "IT-65",
@@ -6,7 +8,7 @@
  "level": "subnational",
  "jurisdiction_unit": "Abruzzo",
  "acts": 2199,
- "history": "as enacted, as republished in Gazzetta Ufficiale 3a Serie Speciale - Regioni; not consolidated; non-authentic electronic copy",
+ "history": "as-enacted",
  "checked_on": "2026-12-14",
  "source": "https://www.gazzettaufficiale.it/ricercaArchivioCompleto/regioni/",
  "coverage": "acts dated 1987-08-27 to 2026-05-07; laws, regulations and decrees that are regulations by their title or preamble; budget laws kept; rectification notices skipped",
@@ -16,5 +18,6 @@
   "started": "2026-12-13T23:01:37Z",
   "updated": "2026-12-14T08:03:19Z",
   "status": "done"
- }
+ },
+ "record_note": "as enacted, as republished in Gazzetta Ufficiale 3a Serie Speciale - Regioni; not consolidated; non-authentic electronic copy"
 }
