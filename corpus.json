@@ -11,7 +11,7 @@
  "history": "as-enacted",
  "checked_on": "2026-12-14",
  "source": "https://www.gazzettaufficiale.it/ricercaArchivioCompleto/regioni/",
- "coverage": "acts dated 1987-08-27 to 2026-05-07; laws, regulations and decrees that are regulations by their title or preamble; budget laws kept; rectification notices skipped",
+ "coverage": "2199 acts: 2199 dated by their own heading, from 1987-08-27 to 2026-05-07; text as enacted",
  "crawl": {
   "host": "www.gazzettaufficiale.it",
   "requests": 28049,
@@ -19,5 +19,8 @@
   "updated": "2026-12-14T08:03:19Z",
   "status": "done"
  },
- "record_note": "as enacted, as republished in Gazzetta Ufficiale 3a Serie Speciale - Regioni; not consolidated; non-authentic electronic copy"
+ "record_note": "as enacted, as republished in Gazzetta Ufficiale 3a Serie Speciale - Regioni; not consolidated; non-authentic electronic copy",
+ "in_force_trailer": "In-force",
+ "history_from": "1987-08-27",
+ "record_to": "2026-12-14"
 }

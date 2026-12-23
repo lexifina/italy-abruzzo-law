@@ -20,9 +20,10 @@ The text is in Italian, exactly as the source prints it.
 
 ## Dates
 
-- The history is a snapshot: its first commit, "as collected 2026-12-14", is dated at noon UTC on that day. There is no commit per change of the law.
-- The date of each act is in its file, in the front matter key `date`.
-- The commit date is the day the collection was closed, not a date of any act.
+- Each act is one commit, in date order, dated (noon, local time) by the date its own heading gives; the `In-force` and `Enacted` trailers hold that day.
+- Every act's heading gives its day.
+- The text is each act as enacted, as the source republishes it.
+- Rebuilt on 2026-12-23 from the single commit "as collected 2026-12-14"; the earlier history is kept at `refs/backup/main-pre-rebuild-20261223`.
 
 ## Files
 
